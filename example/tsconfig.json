@@ -1,0 +1,11 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "expo-streaming-service-player": ["../src/index"],
+      "expo-streaming-service-player/*": ["../src/*"]
+    }
+  }
+}
