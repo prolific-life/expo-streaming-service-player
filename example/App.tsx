@@ -9,7 +9,7 @@ import {
   ScrollView,
   SafeAreaView,
 } from 'react-native';
-import { useStreamingServicePlayer, ServiceType } from '../src';
+import { useStreamingServicePlayer, ServiceType } from 'expo-streaming-service-player';
 
 export default function App() {
   const [clientId, setClientId] = useState('');

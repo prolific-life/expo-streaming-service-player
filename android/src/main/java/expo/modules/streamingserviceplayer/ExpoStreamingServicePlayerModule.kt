@@ -27,22 +27,22 @@ class ExpoStreamingServicePlayerModule : Module() {
       println("ExpoStreamingServicePlayerModule: setCurrentTime called with: $timeFromStart")
     }
 
-    AsyncFunction("getCurrentTime") { () ->
+    AsyncFunction("getCurrentTime") {
       // TODO: Implement get current time
       0.0
     }
 
-    AsyncFunction("getIsPlaying") { () ->
+    AsyncFunction("getIsPlaying") {
       // TODO: Implement get is playing
       false
     }
 
-    AsyncFunction("getIsConnected") { () ->
+    AsyncFunction("getIsConnected") {
       // TODO: Implement get is connected
       false
     }
 
-    AsyncFunction("getTrackInfo") { () ->
+    AsyncFunction("getTrackInfo") {
       // TODO: Implement get track info
       null
     }
